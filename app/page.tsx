@@ -9,7 +9,7 @@ export default function Home() {
       <HeaderNav />
       <main className="my-32 max-w-7xl mx-auto">
         <section className="flex flex-col items-center justify-center text-center py-32">
-          <h1 className="text-5xl md:text-6xl font-light text-[#0F0765] mb-4">
+          <h1 className="text-5xl md:text-6xl font-light mb-4">
             Coming Soon
           </h1>
           <p className="text-lg text-gray-600 max-w-xl mb-8">
